@@ -1,5 +1,7 @@
 Phase 1 — LLM application foundations
+<br>
 Weeks 1–2
+<br>
 Objective: Understand how to communicate with LLMs and build your first AI-powered application.
 
 Learn:
@@ -19,7 +21,9 @@ Completion criteria:
 - [ ] Store conversation history in memory.
 
 Phase 2 — Structured AI applications
+<br>
 Weeks 3–4
+<br>
 Objective: Make LLM outputs useful and predictable for software applications.
 
 Learn:
@@ -40,6 +44,7 @@ Completion criteria:
 - [ ] Handle invalid tool calls safely.
 
 Phase 3 — RAG and knowledge systems
+<br>
 Weeks 5–7
 Objective: Make AI applications work with external knowledge.
 
@@ -64,7 +69,9 @@ Completion criteria:
 - [ ] Test retrieval quality with sample questions.
 
 Phase 4 — AI agents and workflows
+<br>
 Weeks 8–10
+<br>
 Objective: Move from simple LLM calls to autonomous, controlled workflows.
 
 Learn:
@@ -87,7 +94,9 @@ Completion criteria:
 - [ ] Verify task completion using postconditions.
 
 Phase 5 — Frameworks and architecture
+<br>
 Weeks 11–13
+<br>
 Objective: Understand how production-oriented AI systems are structured.
 
 Learn:
@@ -109,7 +118,9 @@ Completion criteria:
 - [ ] Understand when multiple agents are unnecessary.
 
 Phase 6 — Production AI engineering
+<br>
 Weeks 14–16
+<br>
 Objective: Make AI applications reliable, secure and measurable.
 
 Learn:
